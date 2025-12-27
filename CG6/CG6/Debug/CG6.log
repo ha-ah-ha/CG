@@ -1,0 +1,7 @@
+﻿  coefficients.cpp
+D:\wenjian\vs files\CG6\CG6\coefficients.cpp(106,23): warning C4244: “参数”: 从“double”转换到“GLfloat”，可能丢失数据
+D:\wenjian\vs files\CG6\CG6\coefficients.cpp(106,20): warning C4244: “参数”: 从“double”转换到“GLfloat”，可能丢失数据
+D:\wenjian\vs files\CG6\CG6\coefficients.cpp(116,20): warning C4244: “参数”: 从“double”转换到“GLfloat”，可能丢失数据
+  new.cpp
+  正在生成代码...
+  CG6.vcxproj -> D:\wenjian\vs files\CG6\Debug\CG6.exe

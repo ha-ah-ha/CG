@@ -1,0 +1,3 @@
+﻿  test.cpp
+D:\wenjian\vs files\CG1\test.cpp(105,32): warning C4305: “参数”: 从“double”到“GLfloat”截断
+  CG1.vcxproj -> D:\wenjian\vs files\CG1\Debug\CG1.exe

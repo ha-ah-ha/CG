@@ -1,0 +1,6 @@
+﻿  Sutherland-Hodgman.cpp
+D:\wenjian\vs files\CG3\CG3\Sutherland-Hodgman.cpp(57,28): warning C4305: “参数”: 从“double”到“GLfloat”截断
+D:\wenjian\vs files\CG3\CG3\Sutherland-Hodgman.cpp(77,41): warning C4305: “参数”: 从“double”到“GLfloat”截断
+D:\wenjian\vs files\CG3\CG3\Sutherland-Hodgman.cpp(97,18): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+D:\wenjian\vs files\CG3\CG3\Sutherland-Hodgman.cpp(98,18): warning C4244: “初始化”: 从“double”转换到“float”，可能丢失数据
+  CG3.vcxproj -> D:\wenjian\vs files\CG3\Debug\CG3.exe
